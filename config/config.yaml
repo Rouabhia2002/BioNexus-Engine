@@ -1,0 +1,27 @@
+# =========================
+# CONFIGURATION NEO4J (DOCKER)
+# =========================
+db:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "password123"
+
+# =========================
+# CHEMINS DES DONNÉES
+# =========================
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  embeddings: "data/embeddings"
+
+# =========================
+# CONFIGURATION NLP
+# =========================
+nlp:
+  model: "en_core_web_md"
+
+# =========================
+# PARAMÈTRES API (OPTIONNEL)
+# =========================
+api:
+  email: "ton_email@example.com" # Requis par NCBI/PubMed
